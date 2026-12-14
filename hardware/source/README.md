@@ -2,7 +2,27 @@
 
 These scripts generated every part in `../step`. Each one writes a transaction for Ringwright, a headless parametric CAD engine: parameters with reasons, sketches whose every point is placed by dimension, features, and two checks the kernel must pass before the part is committed (a valid solid, and a volume within 0.05 % of one worked out by hand in the same script).
 
-**Ringwright is not yet public, so these cannot be run today.** They are published as the readable record of the design: every number in `../parameters` and every decision behind it is here. Set `RINGWRIGHT` to the binary's path if you have one.
+They are also the readable record of the design: every number in `../parameters` and every decision behind it is here.
+
+## Build a part yourself
+
+You need [Ringwright](https://github.com/copyleftdev/ringwright) with its Open CASCADE backend, which takes Rust, CMake and a C++ compiler, and Python 3.
+
+```sh
+git clone https://github.com/copyleftdev/ringwright.git
+(cd ringwright && cargo install --path crates/cli --locked --features occt)
+```
+
+Then, from this folder:
+
+```sh
+python3 build_cell.py
+ringwright export --document cell --revision r3
+```
+
+The export prints where it put the STEP file. Parts are kept in `.ringwright/` in this folder; delete it to build the same part again. Set `RINGWRIGHT` to the binary's path if it is not on your `PATH`.
+
+## The scripts
 
 | Script | Builds or checks |
 |---|---|
