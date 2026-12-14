@@ -23,7 +23,8 @@ body { overflow-x: hidden; }
 .link { pointer-events: auto; font-size: 14px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--soft); padding: 7px 2px; margin-right: 6px; }
 .link:hover { border-color: var(--ink); }
 .facts a { color: inherit; }
-@media (max-width: 560px) { .link { display: none; } }
+@media (max-width: 760px) { .credit .with { display: none; } .top .link, .top button { white-space: nowrap; } }
+@media (max-width: 560px) { .link:not(.credit) { display: none; } .credit { position: absolute; top: 100%; right: var(--gut); margin: -6px 0 0; } }
 #sound[aria-pressed="true"] { border-color: var(--ink); }
 
 button { font: inherit; font-size: 14px; color: var(--ink); background: transparent; border: 1px solid var(--soft); border-radius: 3px; padding: 7px 12px; cursor: pointer; }

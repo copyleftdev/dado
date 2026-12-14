@@ -118,7 +118,7 @@ There are no dates on this list. It moves when a step is actually done.
 
 ## Rebuilding from source
 
-The scripts in [`hardware/source`](hardware/source) generated every part. They drive Ringwright, a parametric CAD engine that is not yet public, so today they are a readable record of the design, not something you can run. The STEP files and parameters are the usable specification. See [`hardware/source/README.md`](hardware/source/README.md).
+The scripts in [`hardware/source`](hardware/source) generated every part. They drive [Ringwright](https://github.com/copyleftdev/ringwright), an open-source parametric CAD engine, so you can change a number and build the part again. The STEP files and parameters remain the specification. See [`hardware/source/README.md`](hardware/source/README.md).
 
 ## Licences
 

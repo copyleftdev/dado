@@ -93,6 +93,8 @@ body[data-view="detail"] { overflow: hidden; }
 /* The tile that was picked grows to fill the window while the bench arrives behind it. */
 .flight { position: fixed; z-index: 9; object-fit: contain; pointer-events: none; background: var(--bg); transition: all 0.55s cubic-bezier(0.6, 0, 0.2, 1), opacity 0.35s 0.35s; }
 
+@media (max-width: 760px) { .credit .with { display: none; } .top .link, .top .button { white-space: nowrap; } }
+@media (max-width: 480px) { .credit { position: absolute; top: 100%; right: var(--gut); margin: -6px 0 0; } }
 @media (max-width: 760px) {
   .bench { top: auto; bottom: 0; left: 0; right: 0; transform: none; width: 100%; border-radius: 10px 10px 0 0; padding: 12px var(--gut) calc(12px + env(safe-area-inset-bottom, 0px));
     grid-template-columns: 1fr; gap: 10px; }
